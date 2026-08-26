@@ -1,4 +1,4 @@
-const { fetchTrendingNow } = require("google-trends-now");
+const { fetchTrendingNow } = await import("google-trends-now");
 
 module.exports = async (req, res) => {
   try {
