@@ -1,7 +1,6 @@
-const { fetchTrendingNow } = await import("google-trends-now");
-
 module.exports = async (req, res) => {
   try {
+    const { fetchTrendingNow } = await import("google-trends-now");
     // Allow GET requests only
     if (req.method !== "GET") {
       return res.status(405).json({
